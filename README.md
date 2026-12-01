@@ -10,13 +10,14 @@ Companion links for a booklet on microclimatic planning and design. Each resourc
 | --- | --- | --- |
 | C03-01 | Summer and winter sun paths / Solar position | [Open C03-01](links/chapter-03/C03-01.md) |
 | C03-02 | Typical uncomfortable winter and summer weather / TMY data | [Open C03-02](links/chapter-03/C03-02.md) |
+| C03-03 | Seasonal sunshine and local weather conditions | [Open C03-03](links/chapter-03/C03-03.md) |
 
 ## Naming convention
 
 Resource IDs use `C##-##`:
 
 - `C03` identifies Chapter 3.
-- `01`, `02`, and subsequent numbers identify resources in their order of appearance within that chapter.
+- `01`, `02`, and subsequent numbers are assigned sequentially as resources are added to that chapter.
 - Canonical files are stored in the matching chapter folder, such as `links/chapter-03/C03-02.md`.
 
 Once assigned, an ID and its path should remain unchanged. Replace a failed destination inside the existing resource page rather than creating a new ID for the same purpose.
@@ -44,7 +45,7 @@ GitHub Pages can also use its free `github.io` address. With the current owner a
 
 ## Add a resource
 
-For the next Chapter 3 resource, create `links/chapter-03/C03-03.md` using an existing page as a template and add it to the Chapter 3 table. Start another chapter with `C04-01`, `C05-01`, and so on. Never reuse an assigned ID for an unrelated resource.
+For the next Chapter 3 resource, create `links/chapter-03/C03-04.md` using an existing page as a template and add it to the Chapter 3 table. Start another chapter with `C04-01`, `C05-01`, and so on. Never reuse an assigned ID for an unrelated resource.
 
 ## Scope
 
